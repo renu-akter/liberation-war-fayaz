@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Heroes - Liberation War 1971</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <h1 class="logo">Liberation War 1971</h1>
+    <input type="checkbox" id="nav-toggle" class="nav-toggle">
+    <nav class="nav">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="history.html">History</a></li>
+        <li><a href="heroes.html">Heroes</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+    <label for="nav-toggle" class="nav-toggle-label">
+      <span></span>
+      <span></span>
+      <span></span>
+    </label>
+  </header>
+
+  <main>
+    <section class="section heroes">
+      <div class="container">
+        <h2>Heroes</h2>
+        <div class="heroes-grid">
+          <div class="card">
+            <img src="Image/sheikh mujibar rahman.jpg" alt="Bangabandhu Sheikh Mujibur Rahman">
+            <h3>Bangabandhu Sheikh Mujibur Rahman</h3>
+            <p>Father of the Nation and proclaimer of independence.</p>
+          </div>
+          <div class="card">
+            <img src="Image/General AAK M Mustafa Chowdhury.jpg" alt="General AAK M Mustafa Chowdhury">
+            <h3>General AAK M Mustafa Chowdhury</h3>
+            <p>Valiant military leader of the Mukti Bahini.</p>
+          </div>
+          <div class="card">
+            <img src="Image/Captain P A Khaleque.jpg" alt="Captain P A Khaleque">
+            <h3>Captain P A Khaleque</h3>
+            <p>Hero of the liberation struggle, martyred in battle.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>&copy; 2024 Liberation War 1971. All rights reserved.</p>
+    <p id="datetime"></p>
+  </footer>
+
+  <script>
+    function updateDateTime() {
+      const now = new Date();
+      const options = { weekday: 'long', year: 'numeric', month: 'long', day: 'numeric', hour: '2-digit', minute: '2-digit', second: '2-digit' };
+      document.getElementById('datetime').textContent = now.toLocaleDateString('en-US', options);
+    }
+    updateDateTime();
+    setInterval(updateDateTime, 1000);
+  </script>
+</body>
+</html>
